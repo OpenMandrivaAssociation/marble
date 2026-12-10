@@ -4,8 +4,8 @@
 
 Summary:	A virtual globe and world atlas
 Name:		marble
-Version:	26.08.3
-Release:	4
+Version:	26.12.0
+Release:	1
 Group:		Graphical desktop/KDE
 License:	LGPLv2
 Url:		https://edu.kde.org
